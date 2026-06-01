@@ -1,0 +1,25 @@
+:root {
+  --background: #f7f4ef;
+  --foreground: #231f20;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(circle at top, #fff7e9 0%, var(--background) 45%);
+  color: var(--foreground);
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+}
+
+main {
+  min-height: 100vh;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  gap: 0.75rem;
+}
